@@ -1,0 +1,52 @@
+/* =====================================================================
+   Layout: page frame, site header, section structure, grids, footer
+   ===================================================================== */
+.wrap { max-width: var(--max-width); margin: 0 auto; padding: 0 var(--gutter); }
+
+/* ---------- site header (sticky) ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid transparent;
+  transition: border-color .2s;
+}
+.site-header.scrolled { border-bottom-color: var(--line); }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--nav-h); }
+
+.logo { font-family: var(--font-display); font-weight: 800; font-size: 22px; text-decoration: none; letter-spacing: -.02em; }
+.logo span { color: var(--sage-deep); }
+
+nav ul { display: flex; gap: 30px; list-style: none; align-items: center; }
+nav ul a { text-decoration: none; font-weight: 500; font-size: 15px; color: var(--ink-2); }
+nav ul a:hover { color: var(--ink); }
+nav .btn { padding: 8px 16px; font-size: 14px; }
+
+/* ---------- hero ---------- */
+.hero { padding: 72px 0 56px; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; }
+
+/* ---------- sections ---------- */
+section { padding: var(--section-y) 0; }
+.sec-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 40px; flex-wrap: wrap; }
+.sec-head .mono { color: var(--sage-deep); display: block; margin-bottom: 10px; }
+.sec-head p { color: var(--ink-2); max-width: 30em; }
+
+/* project cards: 12-column grid, cards span 4 (feature: 6) */
+.grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 22px; }
+
+/* experience: dark section */
+#experience { background: var(--ink); color: var(--paper); }
+#experience h2 { color: var(--paper); }
+#experience .sec-head .mono { color: var(--sage); }
+#experience .sec-head p { color: var(--stone); }
+
+.about-grid { display: grid; grid-template-columns: 340px 1fr; gap: 64px; align-items: start; }
+
+#contact { padding: 110px 0 70px; }
+
+/* ---------- footer ---------- */
+footer { padding: 30px 0 50px; color: var(--ink-3); font-size: 14px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }

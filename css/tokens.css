@@ -1,0 +1,38 @@
+/* =====================================================================
+   Design tokens
+   Colors use palette names; every other token is prefixed by category
+   (--font-*, --radius-*, --text-*). Only values that are reused, or that
+   change at a breakpoint (see responsive.css), live here.
+   ===================================================================== */
+:root {
+  /* color */
+  --paper: #f6f5ef;
+  --paper-2: #eceae0;
+  --surface: #fff;
+  --ink: #191a16;
+  --ink-2: #4d4f47;
+  --ink-3: #85877d;
+  --sage: #8fa982;
+  --sage-deep: #5d7552;
+  --sage-wash: #dfe6d6;
+  --stone: #c9c8bb;
+  --line: #d9d7cb;
+  --line-dark: #34362f;
+
+  /* typography */
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --text-base: 17px;
+
+  /* radii */
+  --radius: 14px;
+  --radius-md: 12px;
+  --radius-pill: 999px;
+
+  /* layout & spacing */
+  --max-width: 1180px;
+  --gutter: 28px;
+  --section-y: 88px;
+  --nav-h: 68px;
+}
